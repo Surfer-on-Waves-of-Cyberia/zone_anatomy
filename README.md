@@ -12,4 +12,4 @@ An archival, analytical, and artistic web project exploring the evolution of the
 - Index & metadata: [`index/`](index/)
 - Web application / prototype: [`site/`](site/)
 
-> Note: This is a non-commercial, fan-research project. Raw archival files (`00_raw_vault/`) and working conversions (`01_working_converted/`) are kept local and excluded from version control via `.gitignore`.
+> Note: This is a non-commercial, fan-research project. Raw archival files (`00_raw_vault/`) and working conversions (`01_converted/`) are kept local and excluded from version control via `.gitignore`.
