@@ -1,0 +1,60 @@
+# GENERATED WITH AI
+
+# Archive & heavy media
+00_raw_vault/
+01_converted/
+
+# Heavy media formats if placed accidentally
+*.psd
+*.tif
+*.tiff
+*.tga
+*.mpp
+*.vsd
+*.chm
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+*.xlsm
+*.ods
+*.doc
+*.docx
+*.pdf
+*.sav
+*.dump
+*.bat
+*.exe
+*.dll
+
+# OS & temporary system junk
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+~$*
+.~lock.*
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Logs, caches & temporary build artifacts
+*.log
+*.tmp
+*.bak
+*.cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+node_modules/
+dist/
+build/
+.next/
+.astro/
+.env
+.env.*
+!.env.example
